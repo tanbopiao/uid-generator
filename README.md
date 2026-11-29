@@ -305,3 +305,5 @@ consumer. Since our CPU only has 4 cores, \[1, 8\] is chosen.<br/>
 - 上游：baidu/uid-generator（未归档，末次提交 2023-05）
 - 许可：Apache-2.0（归外，可按许可对外服务）
 - 保存定位：架构深读素材；后续优先盘活（发号 MCP 服务化候选）
+- 保存价值：分布式 ID 设计样本：雪花发号器含时钟回拨教训的完整实现
+- 利用方案：深读（ID 设计取舍）；服务化最优先（发号 MCP，归外）
