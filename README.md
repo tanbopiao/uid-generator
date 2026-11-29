@@ -295,3 +295,13 @@ consumer. Since our CPU only has 4 cores, \[1, 8\] is chosen.<br/>
 |throughput|6,462,726|6,542,259|6,077,717|6,377,958|7,002,410|6,599,113|7,360,934|6,490,969|
 
 ![throughput3](doc/throughput3.png)
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：baidu/uid-generator（未归档，末次提交 2023-05）
+- 许可：Apache-2.0（归外，可按许可对外服务）
+- 保存定位：架构深读素材；后续优先盘活（发号 MCP 服务化候选）
